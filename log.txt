@@ -593,3 +593,72 @@
 2026-08-06 21:12:57,618 - INFO - The following inspection_form_ids have version issues: ['RVSCIVAA', 'RVSGANAA']
 2026-08-06 21:13:07,258 - INFO - 2 rows with script version issues removed and stored in probematic_scripts.csv
 2026-08-06 21:13:51,901 - INFO - Date consistency check passed
+2026-10-06 16:00:41,906 - INFO - Snowflake Connector for Python Version: 4.2.0, Python Version: 3.13.6, Platform: Windows-11-10.0.26100-SP0
+2026-10-06 16:00:41,910 - INFO - Connecting to GLOBAL Snowflake domain
+2026-10-06 16:00:41,912 - WARNING - Dependency 'keyring' is not installed, cannot cache id token. You might experience multiple authentication pop ups while using ExternalBrowser/OAuth/MFA Authenticator. To avoid this please install keyring module using the following command:
+ pip install snowflake-connector-python[secure-local-storage]
+2026-10-06 16:01:20,237 - INFO - Attempting to read data from C:\Users\robert.everitt\OneDrive - National Grid\Data Engineering Course\Data\Importance_Scores.xlsx
+2026-10-06 16:01:21,163 - INFO - Sucessully read data
+2026-10-06 16:01:21,247 - INFO - Attempting to read data from C:\Users\robert.everitt\OneDrive - National Grid\Data Engineering Course\Data\Script_Versions.xlsx
+2026-10-06 16:01:21,292 - INFO - Sucessully read data
+2026-10-06 16:01:31,469 - INFO - Visual inspection data cleansed and standardized
+2026-10-06 16:01:31,784 - INFO - Unavailable assets stored in df_not_available
+2026-10-06 16:01:32,350 - INFO - Assets with no deterioration reported stored in df_no_deterioration
+2026-10-06 16:01:38,202 - INFO - Civil Items and Photos identified in df_vi_civil
+2026-10-06 16:01:39,075 - INFO - The following inspection_form_ids have version issues: ['RVSGANAA', 'RVSCIVAA']
+2026-10-06 16:01:39,222 - INFO - 2 rows with script version issues removed and stored in probematic_scripts.csv
+2026-10-06 16:01:39,517 - INFO - Date consistency check passed
+2026-10-13 16:00:36,497 - INFO - Snowflake Connector for Python Version: 4.2.0, Python Version: 3.13.6, Platform: Windows-11-10.0.26200-SP0
+2026-10-13 16:00:36,502 - INFO - Connecting to GLOBAL Snowflake domain
+2026-10-13 16:00:36,504 - WARNING - Dependency 'keyring' is not installed, cannot cache id token. You might experience multiple authentication pop ups while using ExternalBrowser/OAuth/MFA Authenticator. To avoid this please install keyring module using the following command:
+ pip install snowflake-connector-python[secure-local-storage]
+2026-10-13 16:01:41,930 - INFO - Attempting to read data from C:\Users\robert.everitt\OneDrive - National Grid\Data Engineering Course\Data\Importance_Scores.xlsx
+2026-10-13 16:01:43,202 - INFO - Sucessully read data
+2026-10-13 16:01:43,268 - INFO - Attempting to read data from C:\Users\robert.everitt\OneDrive - National Grid\Data Engineering Course\Data\Script_Versions.xlsx
+2026-10-13 16:01:43,313 - INFO - Sucessully read data
+2026-10-13 16:02:10,237 - INFO - Visual inspection data cleansed and standardized
+2026-10-13 16:02:10,798 - INFO - Unavailable assets stored in df_not_available
+2026-10-13 16:02:11,916 - INFO - Assets with no deterioration reported stored in df_no_deterioration
+2026-10-13 16:02:20,708 - INFO - Civil Items and Photos identified in df_vi_civil
+2026-10-13 16:02:21,746 - INFO - The following inspection_form_ids have version issues: ['RVSGANAA', 'RVSCIVAA']
+2026-10-13 16:02:21,964 - INFO - 2 rows with script version issues removed and stored in probematic_scripts.csv
+2026-10-13 16:02:22,287 - INFO - Date consistency check passed
+2026-10-14 19:34:33,583 - INFO - Snowflake Connector for Python Version: 4.2.0, Python Version: 3.13.6, Platform: Windows-11-10.0.26200-SP0
+2026-10-14 19:34:33,586 - INFO - Connecting to GLOBAL Snowflake domain
+2026-10-14 19:34:33,588 - WARNING - Dependency 'keyring' is not installed, cannot cache id token. You might experience multiple authentication pop ups while using ExternalBrowser/OAuth/MFA Authenticator. To avoid this please install keyring module using the following command:
+ pip install snowflake-connector-python[secure-local-storage]
+2026-10-15 10:43:14,132 - INFO - Snowflake Connector for Python Version: 4.2.0, Python Version: 3.13.6, Platform: Windows-11-10.0.26200-SP0
+2026-10-15 10:43:14,138 - INFO - Connecting to GLOBAL Snowflake domain
+2026-10-15 10:43:14,140 - WARNING - Dependency 'keyring' is not installed, cannot cache id token. You might experience multiple authentication pop ups while using ExternalBrowser/OAuth/MFA Authenticator. To avoid this please install keyring module using the following command:
+ pip install snowflake-connector-python[secure-local-storage]
+2026-11-03 16:17:32,300 - INFO - Snowflake Connector for Python Version: 4.2.0, Python Version: 3.13.6, Platform: Windows-11-10.0.26200-SP0
+2026-11-03 16:17:32,303 - INFO - Connecting to GLOBAL Snowflake domain
+2026-11-03 16:17:32,305 - WARNING - Dependency 'keyring' is not installed, cannot cache id token. You might experience multiple authentication pop ups while using ExternalBrowser/OAuth/MFA Authenticator. To avoid this please install keyring module using the following command:
+ pip install snowflake-connector-python[secure-local-storage]
+2026-11-03 20:29:59,091 - INFO - Attempting to read data from C:\Users\robert.everitt\OneDrive - National Grid\Data Engineering Course\Data\Importance_Scores_Nov2026_update.xlsx
+2026-11-03 20:29:59,122 - ERROR - Error reading file: [Errno 2] No such file or directory: 'C:\\Users\\robert.everitt\\OneDrive - National Grid\\Data Engineering Course\\Data\\Importance_Scores_Nov2026_update.xlsx'
+2026-11-03 20:30:45,476 - INFO - Attempting to read data from C:\Users\robert.everitt\OneDrive - National Grid\Data Engineering Course\Data\Importance_Scores_Nov2026_update.xlsx
+2026-11-03 20:30:45,482 - ERROR - Error reading file: [Errno 2] No such file or directory: 'C:\\Users\\robert.everitt\\OneDrive - National Grid\\Data Engineering Course\\Data\\Importance_Scores_Nov2026_update.xlsx'
+2026-11-03 21:04:59,694 - INFO - Attempting to read data from C:\Users\robert.everitt\OneDrive - National Grid\Data Engineering Course\Data\Importance_Scores_Nov2026_update.xlsx
+2026-11-03 21:04:59,699 - ERROR - Error reading file: [Errno 2] No such file or directory: 'C:\\Users\\robert.everitt\\OneDrive - National Grid\\Data Engineering Course\\Data\\Importance_Scores_Nov2026_update.xlsx'
+2026-11-03 21:05:27,251 - INFO - Attempting to read data from C:\Users\robert.everitt\OneDrive - National Grid\Data Engineering Course\Data\Importance_Scores_Nov2026_update.xlsx
+2026-11-03 21:05:27,260 - ERROR - Error reading file: [Errno 2] No such file or directory: 'C:\\Users\\robert.everitt\\OneDrive - National Grid\\Data Engineering Course\\Data\\Importance_Scores_Nov2026_update.xlsx'
+2026-11-03 21:06:06,455 - INFO - Attempting to read data from C:\Users\robert.everitt\OneDrive - National Grid\Data Engineering Course\Data\Importance_Scores_Nov2026_update.xlsx
+2026-11-03 21:06:06,459 - ERROR - Error reading file: [Errno 2] No such file or directory: 'C:\\Users\\robert.everitt\\OneDrive - National Grid\\Data Engineering Course\\Data\\Importance_Scores_Nov2026_update.xlsx'
+2026-11-03 21:07:00,348 - INFO - Attempting to read data from C:\Users\robert.everitt\OneDrive - National Grid\Data Engineering Course\Data\Importance_Scores_Nov2026_update.xlsx
+2026-11-03 21:07:00,499 - INFO - Sucessfully read data
+2026-11-03 21:07:28,043 - INFO - Snowflake Connector for Python Version: 4.2.0, Python Version: 3.13.6, Platform: Windows-11-10.0.26200-SP0
+2026-11-03 21:07:28,051 - INFO - Connecting to GLOBAL Snowflake domain
+2026-11-03 21:07:28,058 - WARNING - Dependency 'keyring' is not installed, cannot cache id token. You might experience multiple authentication pop ups while using ExternalBrowser/OAuth/MFA Authenticator. To avoid this please install keyring module using the following command:
+ pip install snowflake-connector-python[secure-local-storage]
+2026-11-03 21:08:20,104 - INFO - Attempting to read data from C:\Users\robert.everitt\OneDrive - National Grid\Data Engineering Course\Data\Importance_Scores_Nov2026_update.xlsx
+2026-11-03 21:08:20,151 - INFO - Sucessfully read data
+2026-11-03 21:08:20,171 - INFO - Attempting to read data from C:\Users\robert.everitt\OneDrive - National Grid\Data Engineering Course\Data\Script_Versions.xlsx
+2026-11-03 21:08:20,213 - INFO - Sucessully read data
+2026-11-03 21:08:36,990 - INFO - Visual inspection data cleansed and standardized
+2026-11-03 21:08:37,362 - INFO - Unavailable assets stored in df_not_available
+2026-11-03 21:08:38,414 - INFO - Assets with no deterioration reported stored in df_no_deterioration
+2026-11-03 21:08:52,219 - INFO - Civil Items and Photos identified in df_vi_civil
+2026-11-03 21:08:53,421 - INFO - The following inspection_form_ids have version issues: ['RVSGANAA', 'RVSCIVAA']
+2026-11-03 21:08:53,667 - INFO - 2 rows with script version issues removed and stored in probematic_scripts.csv
+2026-11-03 21:08:53,920 - INFO - Date consistency check passed
