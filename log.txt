@@ -722,3 +722,81 @@
 2026-11-04 13:37:52,561 - INFO - The following inspection_form_ids have version issues: ['RVSGANAA', 'RVSCIVAA']
 2026-11-04 13:37:52,848 - INFO - 2 rows with script version issues removed and stored in probematic_scripts.csv
 2026-11-04 13:37:53,089 - INFO - Date consistency check passed
+2026-12-29 15:04:03,263 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-29 15:04:03,266 - INFO - building a new HTTP client proxy_mode=env
+2026-12-29 15:04:03,274 - INFO - Starting Snowflake login process
+2026-12-29 15:04:03,276 - INFO - Starting external browser authentication
+2026-12-29 15:04:06,736 - INFO - External browser authentication completed successfully elapsed_ms=3459 consent_cache_id_token=None
+2026-12-29 15:04:06,753 - INFO - Making Snowflake login request login_url=https://ng-etao.privatelink.snowflakecomputing.com/session/v1/login-request
+2026-12-29 15:04:07,887 - INFO - Snowflake login completed successfully session_id=25946130166078 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.109 dpop_bound=false
+2026-12-29 15:04:07,939 - INFO - Executing sync query request_id=1bd07a5c-a67d-4b58-8a88-d1a766cbae6b
+2026-12-29 15:04:08,638 - INFO - Executing sync query request_id=327549d9-3624-4bc7-9c4c-99a9a3e2cce1
+2026-12-29 15:04:08,756 - INFO - Executing sync query request_id=d830e68d-cadb-4494-b292-256ae411f621
+2026-12-29 15:04:08,817 - INFO - Executing sync query request_id=9699d4b5-888f-44d9-8329-4e40071726d6
+2026-12-29 15:07:13,308 - INFO - Attempting to read data from C:\Users\robert.everitt\OneDrive - National Grid\Data Engineering Course\Data\Importance_Scores_Nov2026_update.xlsx
+2026-12-29 15:07:14,131 - INFO - Sucessfully read data
+2026-12-29 15:07:46,588 - INFO - Attempting to read data from C:\Users\robert.everitt\OneDrive - National Grid\Data Engineering Course\Data\Script_Versions.xlsx
+2026-12-29 15:07:47,009 - INFO - Sucessully read data
+2026-12-29 15:20:44,278 - INFO - Visual inspection data cleansed and standardized
+2026-12-29 15:20:50,719 - INFO - Unavailable assets stored in df_not_available
+2026-12-29 15:20:56,862 - INFO - Assets with no deterioration reported stored in df_no_deterioration
+2026-12-29 15:21:21,279 - INFO - Civil Items and Photos identified in df_vi_civil
+2026-12-29 15:21:48,665 - INFO - The following inspection_form_ids have version issues: ['RVSCIVAA', 'RVSGANAA']
+2026-12-29 15:21:57,572 - INFO - 3072 rows excluded due to script versions exceeding their expected versions.
+2026-12-29 15:24:33,271 - INFO - 0 rows excluded due to script versions exceeding their expected versions.
+2026-12-29 15:24:50,735 - INFO - 978 rows removed due to script version issues across 2 inspection scripts, and stored in problematic_scripts.csv.
+2026-12-29 15:40:15,908 - INFO - The following inspection_form_ids have version issues: ['RVSCIVAA', 'RVSGANAA']
+2026-12-29 15:40:23,154 - INFO - 3072 rows excluded due to script versions exceeding their expected versions.
+2026-12-29 15:40:35,170 - INFO - 978 rows removed due to script version issues across 2 inspection scripts, and stored in problematic_scripts.csv.
+2026-12-29 15:42:00,041 - INFO - The following inspection_form_ids have version issues: ['RVSCIVAA', 'RVSGANAA']
+2026-12-29 15:42:05,059 - INFO - 3072 rows excluded due to script versions exceeding their expected versions.
+2026-12-29 15:42:27,317 - INFO - Date consistency check passed
+2026-12-29 16:31:28,739 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-29 16:31:28,742 - INFO - building a new HTTP client proxy_mode=env
+2026-12-29 16:31:28,749 - INFO - Starting Snowflake login process
+2026-12-29 16:31:28,753 - INFO - Starting external browser authentication
+2026-12-29 16:31:32,314 - INFO - External browser authentication completed successfully elapsed_ms=3560 consent_cache_id_token=None
+2026-12-29 16:31:32,328 - INFO - Making Snowflake login request login_url=https://ng-etao.privatelink.snowflakecomputing.com/session/v1/login-request
+2026-12-29 16:31:32,893 - INFO - Snowflake login completed successfully session_id=25946130169090 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.109 dpop_bound=false
+2026-12-29 16:31:32,924 - INFO - Executing sync query request_id=18782764-a82c-4fa1-a3e9-d0a65b1d8a71
+2026-12-29 16:31:33,037 - INFO - Executing sync query request_id=1470831d-cb88-4dfa-87b1-fe23a26b3835
+2026-12-29 16:31:33,136 - INFO - Executing sync query request_id=b596e1ab-9a55-4152-8580-bf11f46331b9
+2026-12-29 16:31:33,240 - INFO - Executing sync query request_id=650f4724-150e-45b9-923c-477f367b0fcb
+2026-12-29 16:32:10,706 - INFO - Attempting to read data from C:\Users\robert.everitt\OneDrive - National Grid\Data Engineering Course\Data\Importance_Scores_Nov2026_update.xlsx
+2026-12-29 16:32:11,329 - INFO - Sucessfully read data
+2026-12-29 16:32:11,342 - INFO - Attempting to read data from C:\Users\robert.everitt\OneDrive - National Grid\Data Engineering Course\Data\Script_Versions.xlsx
+2026-12-29 16:32:11,359 - INFO - Sucessully read data
+2026-12-29 16:32:12,399 - INFO - Visual inspection data cleansed and standardized
+2026-12-29 16:32:12,450 - INFO - Unavailable assets stored in df_not_available
+2026-12-29 16:32:12,588 - INFO - Assets with no deterioration reported stored in df_no_deterioration
+2026-12-29 16:32:25,104 - INFO - Civil Items and Photos identified in df_vi_civil
+2026-12-29 16:32:25,301 - INFO - The following inspection_form_ids have version issues: ['RVSCIVAA', 'RVSGANAA']
+2026-12-29 16:32:25,386 - INFO - 3072 rows excluded due to script versions exceeding their expected versions.
+2026-12-29 16:32:25,449 - INFO - Date consistency check passed
+2026-12-29 16:57:58,862 - WARNING - 336 inspections contain conflicting asset health classifications.
+2026-12-29 16:57:58,911 - INFO - Asset health output contains 78339 unique inspection records.
+2026-12-29 16:57:58,912 - INFO - Duplicate inspection records remaining: 0
+2026-12-29 17:03:11,389 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-29 17:03:11,392 - INFO - reusing the cached HTTP client proxy_mode=env
+2026-12-29 17:03:11,395 - INFO - Starting Snowflake login process
+2026-12-29 17:03:11,399 - INFO - Starting external browser authentication
+2026-12-29 17:03:14,043 - INFO - External browser authentication completed successfully elapsed_ms=2644 consent_cache_id_token=None
+2026-12-29 17:03:14,047 - INFO - Making Snowflake login request login_url=https://ng-etao.privatelink.snowflakecomputing.com/session/v1/login-request
+2026-12-29 17:03:14,321 - INFO - Snowflake login completed successfully session_id=25946130180450 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.109 dpop_bound=false
+2026-12-29 17:03:14,328 - INFO - Executing sync query request_id=2b5d92e6-fb3b-4ac7-b4b5-5c63d0df885e
+2026-12-29 17:03:14,433 - INFO - Executing sync query request_id=0ff66e19-54d3-448f-a134-d78d44d16701
+2026-12-29 17:03:14,826 - INFO - Executing sync query request_id=18c58a65-5d75-4432-a823-a6d364a72361
+2026-12-29 17:03:14,957 - INFO - Executing sync query request_id=6b0c4d65-4caa-4d26-b023-f169c3b4aa53
+2026-12-29 17:04:24,092 - INFO - Attempting to read data from C:\Users\robert.everitt\OneDrive - National Grid\Data Engineering Course\Data\Importance_Scores_Nov2026_update.xlsx
+2026-12-29 17:04:24,115 - INFO - Sucessfully read data
+2026-12-29 17:04:24,127 - INFO - Attempting to read data from C:\Users\robert.everitt\OneDrive - National Grid\Data Engineering Course\Data\Script_Versions.xlsx
+2026-12-29 17:04:24,148 - INFO - Sucessully read data
+2026-12-29 17:04:25,148 - INFO - Visual inspection data cleansed and standardized
+2026-12-29 17:04:25,192 - INFO - Unavailable assets stored in df_not_available
+2026-12-29 17:04:25,308 - INFO - Assets with no deterioration reported stored in df_no_deterioration
+2026-12-29 17:04:37,551 - INFO - Civil Items and Photos identified in df_vi_civil
+2026-12-29 17:04:37,741 - INFO - The following inspection_form_ids have version issues: ['RVSCIVAA', 'RVSGANAA']
+2026-12-29 17:04:37,827 - INFO - 3072 rows excluded due to script versions exceeding their expected versions.
+2026-12-29 17:04:37,890 - INFO - Date consistency check passed
+2026-12-29 17:04:54,521 - WARNING - 336 inspections contain conflicting asset health classifications.
+2026-12-29 17:04:54,595 - INFO - Asset health output contains 78339 unique inspection records.
