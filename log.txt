@@ -800,3 +800,4 @@
 2026-12-29 17:04:37,890 - INFO - Date consistency check passed
 2026-12-29 17:04:54,521 - WARNING - 336 inspections contain conflicting asset health classifications.
 2026-12-29 17:04:54,595 - INFO - Asset health output contains 78339 unique inspection records.
+2026-12-29 17:04:54,596 - INFO - Duplicate inspection records remaining: 0
