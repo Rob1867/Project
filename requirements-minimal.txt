@@ -1,9 +1,0 @@
-pandas
-numpy
-snowflake-connector-python
-python-dotenv
-pywin32
-matplotlib
-openpyxl
-pyarrow
-ipykernel
