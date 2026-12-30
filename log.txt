@@ -801,3 +801,53 @@
 2026-12-29 17:04:54,521 - WARNING - 336 inspections contain conflicting asset health classifications.
 2026-12-29 17:04:54,595 - INFO - Asset health output contains 78339 unique inspection records.
 2026-12-29 17:04:54,596 - INFO - Duplicate inspection records remaining: 0
+2026-12-30 09:28:34,808 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-30 09:28:34,812 - INFO - building a new HTTP client proxy_mode=env
+2026-12-30 09:28:34,821 - INFO - Starting Snowflake login process
+2026-12-30 09:28:34,824 - INFO - Starting external browser authentication
+2026-12-30 09:28:37,655 - INFO - External browser authentication completed successfully elapsed_ms=2831 consent_cache_id_token=None
+2026-12-30 09:28:37,682 - INFO - Making Snowflake login request login_url=https://ng-etao.privatelink.snowflakecomputing.com/session/v1/login-request
+2026-12-30 09:28:37,957 - INFO - Snowflake login completed successfully session_id=25946130367754 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.109 dpop_bound=false
+2026-12-30 09:28:38,010 - INFO - Executing sync query request_id=198d37a6-d1d6-4bb2-8839-a26999cbeb4a
+2026-12-30 09:28:38,186 - INFO - Executing sync query request_id=af74a935-1c50-4180-ba69-0216774e9fe0
+2026-12-30 09:28:38,292 - INFO - Executing sync query request_id=0d6bc467-6ce3-4f68-b364-43c9c4dda812
+2026-12-30 09:28:38,423 - INFO - Executing sync query request_id=646a0e60-06ee-484c-ac34-9e521f3fe221
+2026-12-30 09:29:03,098 - INFO - Attempting to read data from C:\Users\robert.everitt\OneDrive - National Grid\Data Engineering Course\Data\Importance_Scores_Nov2026_update.xlsx
+2026-12-30 09:29:03,462 - INFO - Sucessfully read data
+2026-12-30 09:29:03,471 - INFO - Attempting to read data from C:\Users\robert.everitt\OneDrive - National Grid\Data Engineering Course\Data\Script_Versions.xlsx
+2026-12-30 09:29:03,486 - INFO - Sucessully read data
+2026-12-30 09:29:04,199 - INFO - Visual inspection data cleansed and standardized
+2026-12-30 09:29:04,230 - INFO - Unavailable assets stored in df_not_available
+2026-12-30 09:29:04,312 - INFO - Assets with no deterioration reported stored in df_no_deterioration
+2026-12-30 09:29:11,155 - INFO - Civil Items and Photos identified in df_vi_civil
+2026-12-30 09:29:11,283 - INFO - The following inspection_form_ids have version issues: ['RVSCIVAA', 'RVSGANAA']
+2026-12-30 09:29:11,356 - INFO - 3072 rows excluded due to script versions exceeding their expected versions.
+2026-12-30 09:29:11,426 - INFO - Date consistency check passed
+2026-12-30 09:29:23,185 - WARNING - 336 inspections contain conflicting asset health classifications.
+2026-12-30 09:29:23,233 - INFO - Asset health output contains 78339 unique inspection records.
+2026-12-30 09:29:23,234 - INFO - Duplicate inspection records remaining: 0
+2026-12-30 10:12:29,624 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-30 10:12:29,649 - INFO - building a new HTTP client proxy_mode=env
+2026-12-30 10:12:29,663 - INFO - Starting Snowflake login process
+2026-12-30 10:12:29,669 - INFO - Starting external browser authentication
+2026-12-30 10:12:32,598 - INFO - External browser authentication completed successfully elapsed_ms=2929 consent_cache_id_token=None
+2026-12-30 10:12:32,603 - INFO - Making Snowflake login request login_url=https://ng-etao.privatelink.snowflakecomputing.com/session/v1/login-request
+2026-12-30 10:12:32,953 - INFO - Snowflake login completed successfully session_id=25946130379010 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.44.109 dpop_bound=false
+2026-12-30 10:12:32,986 - INFO - Executing sync query request_id=56bdd91c-9194-4b17-b908-d9e4cbb86871
+2026-12-30 10:12:33,153 - INFO - Executing sync query request_id=3b119944-f9d1-4426-b27f-5ce28c4b22cf
+2026-12-30 10:12:34,180 - INFO - Executing sync query request_id=1edc48af-49f7-4d15-b8fc-1190043b6c3e
+2026-12-30 10:12:34,383 - INFO - Executing sync query request_id=4b7656f1-173a-4758-9cbf-55355123318b
+2026-12-30 10:13:06,174 - INFO - Attempting to read data from C:\Users\robert.everitt\OneDrive - National Grid\Data Engineering Course\Data\Importance_Scores_Nov2026_update.xlsx
+2026-12-30 10:13:06,551 - INFO - Sucessfully read data
+2026-12-30 10:13:06,560 - INFO - Attempting to read data from C:\Users\robert.everitt\OneDrive - National Grid\Data Engineering Course\Data\Script_Versions.xlsx
+2026-12-30 10:13:06,580 - INFO - Sucessully read data
+2026-12-30 10:13:07,420 - INFO - Visual inspection data cleansed and standardized
+2026-12-30 10:13:07,472 - INFO - Unavailable assets stored in df_not_available
+2026-12-30 10:13:07,572 - INFO - Assets with no deterioration reported stored in df_no_deterioration
+2026-12-30 10:13:16,912 - INFO - Civil Items and Photos identified in df_vi_civil
+2026-12-30 10:13:17,069 - INFO - The following inspection_form_ids have version issues: ['RVSCIVAA', 'RVSGANAA']
+2026-12-30 10:13:17,153 - INFO - 3072 rows excluded due to script versions exceeding their expected versions.
+2026-12-30 10:13:17,228 - INFO - Date consistency check passed
+2026-12-30 10:13:30,505 - WARNING - 336 inspections contain conflicting asset health classifications.
+2026-12-30 10:13:30,561 - INFO - Asset health output contains 78339 unique inspection records.
+2026-12-30 10:13:30,563 - INFO - Duplicate inspection records remaining: 0
