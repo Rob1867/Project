@@ -33,7 +33,7 @@ Scores are expressed on a 0–1 scale. A score of zero indicates no scored deter
 - Windows with Visual Studio Code, the Microsoft Python and Jupyter extensions, and a compatible Python installation.
 - Access to the National Grid Snowflake environment and permission to query `AOCONC_PROD.DATASETS.VISUAL_INSPECTIONS_RESULTS_RS_V3`.
 - Classic Outlook for Windows if email notifications are required (`win32com.client` automation).
-- Python packages listed in `requirements-minimal.txt`.
+- Python packages listed in `requirements.txt`.
 - The two Excel reference files in the `Data` directory.
 
 ## Project layout
@@ -41,7 +41,7 @@ Scores are expressed on a 0–1 scale. A score of zero indicates no scored deter
 ```text
 Project/
   Visual Condition Pipeline.ipynb
-  requirements-minimal.txt
+  requirements.txt
   .env.example
   .gitignore
   README.md
@@ -50,6 +50,7 @@ Project/
     Script_Versions.xlsx
   Outputs/       # generated locally; not tracked by Git
   Logs/          # generated locally; not tracked by Git
+  Reports/       # generated locally; not tracked by Git
 ```
 
 ## First-time setup
@@ -60,7 +61,7 @@ Project/
    ```bat
    py -m venv RMEvenv
    RMEvenv\Scripts\activate.bat
-   python -m pip install -r requirements-minimal.txt
+   python -m pip install -r requirements.txt
    ```
 
    If `py` is unavailable, use `python -m venv RMEvenv`. CMD activation avoids PowerShell script-execution restrictions on some corporate devices.
@@ -94,6 +95,10 @@ The warehouse name includes `QA`, but the source table is in the `AOCONC_PROD` d
 5. The notebook uses classic Outlook to send a run summary to `PIPELINE_EMAIL_RECIPIENT`. When testing changes, consider using `mail.Display()` instead of `mail.Send()`.
 
 ## Outputs
+
+Outputs: Excel and Parquet datasets.
+Reports: CSV files containing excluded script records and conflicting inspection classifications.
+Logs: Execution logs.
 
 | Location | Content |
 |---|---|
